@@ -1,0 +1,17 @@
+Summary: There is an index handling issue with your loop boundaries.
+
+Where to look: Lines 5–8 (while i < j and how j is initialized).
+
+Why: You set j = len(s), but valid indices end at len(s) - 1. Accessing s[j] raises IndexError.
+
+Hint 1: Think about the highest valid index in a list of length n.
+Hint 2: Try adjusting your initialization of j so it points to the last element, not one past it.
+Hint 3: Re-check your condition inside the loop when decreasing j.
+
+Quick experiments:
+- Print i and j values each loop iteration.
+- Run with a very short string ("a").
+- Print len(s) and j before the loop.
+- Try with an empty string.
+
+Next steps: Verify your loop boundaries match Python’s indexing rules. Would you like me to give the corrected line directly?
